@@ -28,4 +28,4 @@ The differential-amplifier and PWM plots in the report are simulation results. T
 
 ## Documentation
 
-[Counter and display report excerpt](dc-motor-counter-report.pdf) - four pages of schematics and component information from the project report.
+[Project report](dc-motor-speed-controller-report.pdf) - project report with the cover section removed.
